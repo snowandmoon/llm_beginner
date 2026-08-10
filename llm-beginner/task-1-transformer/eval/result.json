@@ -1,0 +1,5 @@
+{
+  "attention_correctness": true,
+  "causal_mask": true,
+  "classifier_accuracy": true
+}
